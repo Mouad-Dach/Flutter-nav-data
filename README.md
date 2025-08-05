@@ -20,13 +20,11 @@ Une application mobile simple mais instructive basée sur Flutter pour le progra
     <td><img src="screenshots/Screenshot 2025-06-28 133022.png" width="200"/></td>
     <td><img src="screenshots/Screenshot 2025-06-28 133029.png" width="200"/></td>
     <td><img src="screenshots/Screenshot 2025-06-28 133051.png" width="200"/></td>
-    <td><img src="screenshots/Screenshot 2025-06-28 133112.png" width="200"/></td>
   </tr>
   <tr>
     <td align="center"><b>Login</b></td>
     <td align="center"><b>Sign Up</b></td>
     <td align="center"><b>Account Created</b></td>
-    <td align="center"><b>Wrong Credentials</b></td>
   </tr>
   <tr>
     <td><img src="screenshots/Screenshot 2025-06-28 133124.png" width="200"/></td>
